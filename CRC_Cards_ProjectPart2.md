@@ -1,3 +1,3 @@
 // We need to add the CRC card image here 
 
-![image](https://github.com/CMPUT301W24T49/CMPUT301-Projects/assets/90581536/d53ec365-2ac8-49c9-8181-5f7202e84dbc)
+![image](https://github.com/CMPUT301W24T49/CMPUT301-Projects/assets/90581536/8ca9b171-e7b3-4d15-a178-8ccac64fd4ec)
