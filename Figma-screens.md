@@ -1,3 +1,7 @@
+## Login Flow
+![image](https://github.com/CMPUT301W24T49/CMPUT301-Projects/assets/32204463/bd9a6df4-d800-47d8-90ef-144def408f2d)
+
+
 ## Attendee Flow
 ![image](https://github.com/CMPUT301W24T49/CMPUT301-Projects/assets/90581536/1894d826-5d9a-4c10-9e93-5b9efa2bb039)
 
