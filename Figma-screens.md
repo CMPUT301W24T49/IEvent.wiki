@@ -1,5 +1,3 @@
-### Figma Screens
-
 ## Attendee Flow
 ![image](https://github.com/CMPUT301W24T49/CMPUT301-Projects/assets/32204463/1d191b0b-e9c7-4e02-a2ea-bc0a214ad79e)
 
