@@ -1,5 +1,5 @@
 ## Attendee Flow
-![image](https://github.com/CMPUT301W24T49/CMPUT301-Projects/assets/32204463/1d191b0b-e9c7-4e02-a2ea-bc0a214ad79e)
+![image](https://github.com/CMPUT301W24T49/CMPUT301-Projects/assets/90581536/1894d826-5d9a-4c10-9e93-5b9efa2bb039)
 
 
 ## Organizer Flow
