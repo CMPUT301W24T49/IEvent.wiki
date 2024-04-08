@@ -9,12 +9,14 @@ The user can choose to be the Attendee or the Organizer.
 
 ## Admin Flow
 The admin user has 4 options:  they can browse and delete events, profiles, images or go to their user settings.
--If they click on Events Option button, a list of events is displayed on the screen. They can click on any event they want to browse and a pop up with all the event details will be displayed. They have the option to delete the event from the app by long pressing on the event in the list.
 
--If they click on Profile Option button, a list of all profiles is displayed on the screen. They can click on any profile they want to browse and a pop up with all the profile details will be displayed. They have the option to delete any selected profile from long pressing on the profile in the list.
+-If they click on Events Option button, a list of events will be displayed on the screen. They can click on any event they want to browse and a pop up with all the event details will be displayed. They have the option to delete the event from the app by long pressing on the event in the list.
 
--If they click on Images Option button, a list of all images will be displayed on the screen. They can click on any image they want to browse and a pop up with the image would be displayed.They have the option to delete any selected image from the appusing the delete button
--If they click on Settings button, their user settings page would open where they can log out or go to their profile settings. If they click on th Profile button their profile settings page is displayed where all their user details such as name, email and phone number. The user details are editable.
+-If they click on Profile Option button, a list of all profiles will be displayed on the screen. They can click on any profile they want to browse and a pop up with all the profile details will be displayed. They have the option to delete any selected profile from long pressing on the profile in the list.
+
+-If they click on Images Option button, a list of all images will be displayed on the screen. They can click on any image they want to browse and a pop up with the image will be displayed. They have the option to delete any selected image from the long pressing on the image in the list.
+
+-If they click on Settings button, their user settings page will open and they can log out or go to their profile settings. If they click on the Profile button, their profile settings page is displayed showing all their user details such as name, email and phone number. The user details are editable.
 
 ![image](https://github.com/CMPUT301W24T49/IEvent/assets/32204463/73e65300-ee51-4fa0-8601-8425f2a6e1f1)
 ![image](https://github.com/CMPUT301W24T49/IEvent/assets/32204463/af90ff52-5c39-4fac-8336-89608bd9729a)
