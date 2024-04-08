@@ -2,6 +2,10 @@
 ![image](https://github.com/CMPUT301W24T49/CMPUT301-Projects/assets/32204463/11225350-6363-4004-948a-1269ee596b02)
 ![image](https://github.com/CMPUT301W24T49/CMPUT301-Projects/assets/32204463/f7fd92b3-0b0c-472d-bb12-5b3a3d43928c)
 
+## Home Flow
+The user can choose to be the Attendee or the Organizer.
+
+![image](https://github.com/CMPUT301W24T49/CMPUT301-Projects/assets/32204463/bdc86f0a-7327-48d5-9552-1d6e081da28d)
 ## Admin Flow
 The admin user has 4 options: they 
 
@@ -9,11 +13,6 @@ The admin user has 4 options: they
 ![image](https://github.com/CMPUT301W24T49/CMPUT301-Projects/assets/32204463/d3a29363-0105-48b2-845c-ee822ccba2c5)
 ![image](https://github.com/CMPUT301W24T49/CMPUT301-Projects/assets/32204463/879f3fe6-9150-4700-a42e-0b6d714a9462)
 ![image](https://github.com/CMPUT301W24T49/CMPUT301-Projects/assets/32204463/7949c48c-3729-44ac-bbf6-245f0ff1d834)
-
-## Home Flow
-The user can choose to be the Attendee or the Organizer.
-
-![image](https://github.com/CMPUT301W24T49/CMPUT301-Projects/assets/32204463/bdc86f0a-7327-48d5-9552-1d6e081da28d)
 
 ## Attendee Flow
 ![image](https://github.com/CMPUT301W24T49/CMPUT301-Projects/assets/32204463/f4f8359e-f750-4eb7-959e-77821e3a7bb6)
