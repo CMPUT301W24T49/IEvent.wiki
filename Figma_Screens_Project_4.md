@@ -9,6 +9,7 @@
 ![image](https://github.com/CMPUT301W24T49/CMPUT301-Projects/assets/32204463/7949c48c-3729-44ac-bbf6-245f0ff1d834)
 
 ## Attendee Flow
+![image](https://github.com/CMPUT301W24T49/CMPUT301-Projects/assets/32204463/f4f8359e-f750-4eb7-959e-77821e3a7bb6)
 
 
 
