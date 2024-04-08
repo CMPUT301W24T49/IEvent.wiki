@@ -6,8 +6,9 @@
 The user can choose to be the Attendee or the Organizer.
 
 ![image](https://github.com/CMPUT301W24T49/CMPUT301-Projects/assets/32204463/bdc86f0a-7327-48d5-9552-1d6e081da28d)
+
 ## Admin Flow
-The admin user has 4 options: they 
+The admin user has 4 options:  they can browse and delete events, profiles, images or go to their user settings.
 
 ![image](https://github.com/CMPUT301W24T49/CMPUT301-Projects/assets/32204463/f95b0c60-3b46-4077-9e32-632643d60768)
 ![image](https://github.com/CMPUT301W24T49/CMPUT301-Projects/assets/32204463/d3a29363-0105-48b2-845c-ee822ccba2c5)
