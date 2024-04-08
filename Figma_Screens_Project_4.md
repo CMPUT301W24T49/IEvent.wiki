@@ -13,8 +13,7 @@ The admin user has 4 options:  they can browse and delete events, profiles, imag
 ![image](https://github.com/CMPUT301W24T49/IEvent/assets/32204463/af90ff52-5c39-4fac-8336-89608bd9729a)
 ![image](https://github.com/CMPUT301W24T49/IEvent/assets/32204463/432253e3-735c-4499-9fa2-c25fa167642c)
 ![image](https://github.com/CMPUT301W24T49/IEvent/assets/32204463/4cabdfcc-cb8d-4c82-bcd0-535ad352f7dd)
-
-
+![image](https://github.com/CMPUT301W24T49/IEvent/assets/32204463/f670ce7d-457e-4a3b-ad26-4f27f76a6252)
 
 ## Attendee Flow
 ![image](https://github.com/CMPUT301W24T49/CMPUT301-Projects/assets/32204463/f4f8359e-f750-4eb7-959e-77821e3a7bb6)
