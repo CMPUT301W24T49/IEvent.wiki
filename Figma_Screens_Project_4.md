@@ -7,5 +7,9 @@
 ![image](https://github.com/CMPUT301W24T49/CMPUT301-Projects/assets/32204463/f95b0c60-3b46-4077-9e32-632643d60768)
 
 ## Attendee Flow
+![image](https://github.com/CMPUT301W24T49/CMPUT301-Projects/assets/32204463/e32dcddd-abfb-4518-863f-b05f7cd07dae) 
+![image](https://github.com/CMPUT301W24T49/CMPUT301-Projects/assets/32204463/7949c48c-3729-44ac-bbf6-245f0ff1d834)
+
+
 
 ## Organizer Flow
