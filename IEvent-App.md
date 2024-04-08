@@ -1,4 +1,4 @@
-## Welcome to the project wiki!
+## Welcome to the CMPUT 301 project- IEvent app's wiki!
 
 # Part 2
 ![Brainstorm](https://github.com/CMPUT301W24T49/CMPUT301-Projects/assets/90581536/ba769c0c-24a9-47f1-b383-f0fd6fdccd7f)
