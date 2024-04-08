@@ -1,4 +1,5 @@
 ## Flow Overview
+[Figma Link](https://www.figma.com/file/xLbKS3xikMu55X9yzcLKTU/UI%2FProjectPart4?type=design&node-id=0-1&mode=design&t=C9UQllhoc5shvUr3-0)
 ![image](https://github.com/CMPUT301W24T49/CMPUT301-Projects/assets/32204463/e752a318-3c85-4cd2-9165-04e7c6b3f9a4)
 ![image](https://github.com/CMPUT301W24T49/CMPUT301-Projects/assets/32204463/f7fd92b3-0b0c-472d-bb12-5b3a3d43928c)
 
