@@ -9,6 +9,7 @@
 ![image](https://github.com/CMPUT301W24T49/CMPUT301-Projects/assets/32204463/7949c48c-3729-44ac-bbf6-245f0ff1d834)
 
 ## Home Flow
+The user can choose to be the Attendee or the Organizer.
 ![image](https://github.com/CMPUT301W24T49/CMPUT301-Projects/assets/32204463/bdc86f0a-7327-48d5-9552-1d6e081da28d)
 
 ## Attendee Flow
