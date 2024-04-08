@@ -21,5 +21,6 @@ The admin user has 4 options:  they can browse and delete events, profiles, imag
 ![image](https://github.com/CMPUT301W24T49/CMPUT301-Projects/assets/32204463/78b1d383-617a-4bd0-8ed0-cdd2891d9ca5)
 ![image](https://github.com/CMPUT301W24T49/CMPUT301-Projects/assets/32204463/91d7053c-7da3-45f3-b3f6-6103a74feb93)
 ![image](https://github.com/CMPUT301W24T49/CMPUT301-Projects/assets/32204463/45f7a408-6655-4035-bd91-c88b057d419a)
-![image](https://github.com/CMPUT301W24T49/CMPUT301-Projects/assets/32204463/8cc00b72-66a7-44cb-9f65-7e63db2e7138)
+![image](https://github.com/CMPUT301W24T49/IEvent/assets/32204463/d9cdf0d6-f9c2-415f-8e46-8323efee8654)
+![image](https://github.com/CMPUT301W24T49/IEvent/assets/32204463/78670c35-fa71-4a14-b56c-505c221c998e)
 
