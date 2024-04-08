@@ -9,6 +9,10 @@ The user can choose to be the Attendee or the Organizer.
 
 ## Admin Flow
 The admin user has 4 options:  they can browse and delete events, profiles, images or go to their user settings.
+![image](https://github.com/CMPUT301W24T49/IEvent/assets/32204463/73e65300-ee51-4fa0-8601-8425f2a6e1f1)
+![image](https://github.com/CMPUT301W24T49/IEvent/assets/32204463/af90ff52-5c39-4fac-8336-89608bd9729a)
+![image](https://github.com/CMPUT301W24T49/IEvent/assets/32204463/432253e3-735c-4499-9fa2-c25fa167642c)
+![image](https://github.com/CMPUT301W24T49/IEvent/assets/32204463/4cabdfcc-cb8d-4c82-bcd0-535ad352f7dd)
 
 
 
