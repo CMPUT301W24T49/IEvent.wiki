@@ -17,4 +17,4 @@
 
 [UML](https://github.com/CMPUT301W24T49/IEvent/wiki/UML_project_part_4)
 
-[Sprint Meetings since Project Part 3 deadline] (https://github.com/CMPUT301W24T49/IEvent/wiki/Sprint-Check%E2%80%90in-Meetings)
+[Sprint Meetings since Project Part 3 deadline](https://github.com/CMPUT301W24T49/IEvent/wiki/Sprint-Check%E2%80%90in-Meetings)
