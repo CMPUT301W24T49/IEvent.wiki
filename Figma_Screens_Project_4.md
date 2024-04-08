@@ -5,7 +5,7 @@
 ## Admin Flow
 ![image](https://github.com/CMPUT301W24T49/CMPUT301-Projects/assets/32204463/d3a29363-0105-48b2-845c-ee822ccba2c5)
 ![image](https://github.com/CMPUT301W24T49/CMPUT301-Projects/assets/32204463/f95b0c60-3b46-4077-9e32-632643d60768)
-![image](https://github.com/CMPUT301W24T49/CMPUT301-Projects/assets/32204463/e32dcddd-abfb-4518-863f-b05f7cd07dae) 
+![image](https://github.com/CMPUT301W24T49/CMPUT301-Projects/assets/32204463/879f3fe6-9150-4700-a42e-0b6d714a9462)
 ![image](https://github.com/CMPUT301W24T49/CMPUT301-Projects/assets/32204463/7949c48c-3729-44ac-bbf6-245f0ff1d834)
 
 ## Attendee Flow
